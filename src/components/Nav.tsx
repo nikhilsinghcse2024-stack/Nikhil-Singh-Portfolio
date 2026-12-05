@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { SITE_CONTENT } from '../content';
+import { BrandLogo } from './BrandLogo';
 
 export const Nav: React.FC = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -71,14 +72,8 @@ export const Nav: React.FC = () => {
     <>
       <header className="sticky top-0 z-40 border-b border-[#3A3B3E] bg-[#111214]">
         <div className="mx-auto flex h-16 max-w-[1200px] items-center justify-between gap-8 px-5 sm:px-8">
-          {/* Left: Brand Wordmark */}
-          <a
-            href="#top"
-            onClick={() => setActiveHref('')}
-            className="font-display text-[16px] font-bold tracking-[-0.5px] uppercase text-[#F2EFE8] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5483D]"
-          >
-            {SITE_CONTENT.brandName}
-          </a>
+          {/* Left: Brand Logo Lockup */}
+          <BrandLogo onClick={() => setActiveHref('')} />
 
           {/* Right: Desktop Navigation Links */}
           <nav
@@ -142,13 +137,7 @@ export const Nav: React.FC = () => {
           className="fixed inset-0 z-50 flex flex-col bg-[#111214] text-[#F2EFE8] md:hidden"
         >
           <div className="flex h-16 items-center justify-between border-b border-[#3A3B3E] px-5">
-            <a
-              href="#top"
-              onClick={() => handleLinkClick('')}
-              className="font-display text-[16px] font-bold tracking-[-0.5px] uppercase text-[#F2EFE8]"
-            >
-              {SITE_CONTENT.brandName}
-            </a>
+            <BrandLogo onClick={() => handleLinkClick('')} />
 
             <button
               ref={closeBtnRef}

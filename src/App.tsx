@@ -71,7 +71,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#111214] text-[#F2EFE8]">
+      <div id="home" className="min-h-screen bg-[#111214] text-[#F2EFE8]">
         {/* Accessible Skip to Content Link */}
         <a
           href="#main-content"

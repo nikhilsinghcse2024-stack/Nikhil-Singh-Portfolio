@@ -160,7 +160,7 @@ export const SITE_CONTENT: SiteContent = {
       label: 'View résumé',
       href: '/assets/aistudio/Resume___Mr.Nikhil_Singh_12ef9d99.pdf',
     },
-    ghostText: 'BUILD SHIP GROW',
+    ghostText: 'BUILD & SHIP',
   },
 
   tickerKeywords: [
@@ -202,7 +202,7 @@ export const SITE_CONTENT: SiteContent = {
       {
         id: 'reach',
         index: '01',
-        value: 13,
+        value: 15,
         suffix: 'L+',
         label: 'Community reach',
         caption: 'Shardagram Agra, Instagram',
@@ -210,7 +210,7 @@ export const SITE_CONTENT: SiteContent = {
       {
         id: 'interactions',
         index: '02',
-        value: 40,
+        value: 45,
         suffix: 'K+',
         label: 'Interactions',
         caption: 'Shardagram Agra, Instagram',
@@ -278,10 +278,14 @@ export const SITE_CONTENT: SiteContent = {
         role: 'Founder',
         summary: 'Instagram Community of Sharda University, Agra (@shardagram.agra).',
         bullets: [
-          'Grew the community to 13 lakh+ reach and 40K+ interactions.',
+          'Grew the community to 15 lakh+ reach and 45K+ interactions.',
           'Create reels, stories and posts that drive student engagement and event awareness.',
           'Monetize the page through paid collaborations with brands and event organisers.',
         ],
+        link: {
+          label: 'Instagram (@shardagram.agra)',
+          url: 'https://instagram.com/shardagram.agra',
+        },
       },
     ],
   },
@@ -358,11 +362,11 @@ export const SITE_CONTENT: SiteContent = {
         indexLabel: 'POST / 03',
         date: '22 Oct 2026',
         readTime: '2 min read',
-        title: 'What 13 lakh reach taught me about student communities',
+        title: 'What 15 lakh reach taught me about student communities',
         summary:
-          'Real students, steady reels and one rule: be useful first. What 13 lakh+ reach and 40K+ interactions taught me.',
+          'Real students, steady reels and one rule: be useful first. What 15 lakh+ reach and 45K+ interactions taught me.',
         paragraphs: [
-          'Shardagram Agra grew to 13 lakh+ reach and 40K+ interactions by staying close to what students actually care about: events, updates and campus life.',
+          'Shardagram Agra grew to 15 lakh+ reach and 45K+ interactions by staying close to what students actually care about: events, updates and campus life.',
           'Three things worked. Post consistently, make reels that feel like students made them, and only partner with brands students would genuinely use. Reach gets attention, but trust is what keeps a community coming back.',
         ],
       },
@@ -452,7 +456,7 @@ export const SITE_CONTENT: SiteContent = {
 
   contact: {
     heading: 'GET IN TOUCH',
-    subtitle: 'Open to product collaborations, brand campaigns, and conversations.',
+    subtitle: 'Open to Product Collaborations, Brand Campaigns and Conversations.',
     email: 'mr.nikhil0988@gmail.com',
     phoneDisplay: '+91-9217415104',
     phoneHref: 'tel:+919217415104',
@@ -461,16 +465,9 @@ export const SITE_CONTENT: SiteContent = {
     location: 'Agra, India',
     socials: [
       {
-        label: 'Instagram',
-        handle: '@shardagram.agra',
-        url: 'https://instagram.com/shardagram.agra',
-      },
-      {
-        // PLACEHOLDER: Replace url: null with your LinkedIn URL (e.g. "https://linkedin.com/in/...")
         label: 'LinkedIn',
-        handle: 'Add LinkedIn URL in content.ts',
-        url: null,
-        placeholderNote: 'Placeholder',
+        handle: '/in/nikhil-singh-126b2b265',
+        url: 'https://www.linkedin.com/in/nikhil-singh-126b2b265',
       },
     ],
   },

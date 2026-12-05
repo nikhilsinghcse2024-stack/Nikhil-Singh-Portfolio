@@ -70,11 +70,13 @@ export const Hero: React.FC = () => {
       {/* Decorative outlined ghost text behind the bottom of the hero */}
       <div
         aria-hidden="true"
-        className="pointer-events-none select-none absolute left-0 bottom-[-4vw] z-0 w-max"
+        className="pointer-events-none select-none absolute inset-x-0 bottom-1 md:bottom-[-0.04em] z-0"
       >
-        <span className="hero-ghost-text block font-display font-extrabold uppercase text-[22vw] leading-[0.85] tracking-[-4px] whitespace-nowrap">
-          {hero.ghostText}
-        </span>
+        <div className="mx-auto max-w-[1200px] px-5 sm:px-8 text-center">
+          <span className="hero-ghost-text block font-display font-extrabold uppercase text-[clamp(42px,13.2vw,172px)] leading-[0.92] tracking-[-0.02em] whitespace-nowrap">
+            {hero.ghostText}
+          </span>
+        </div>
       </div>
 
       {/* Main Hero Content (positioned in lower half on desktop) */}
@@ -92,19 +94,19 @@ export const Hero: React.FC = () => {
           {/* Giant 3-line stacked headline (single h1) */}
           <h1
             style={{ textWrap: 'normal' }}
-            className="mt-6 font-display font-extrabold text-[clamp(40px,7.4vw,112px)] leading-[0.95] tracking-[-3px] lg:tracking-[-4px] text-[#F2EFE8]"
+            className="mt-6 font-display font-extrabold text-[clamp(25px,7.4vw,112px)] leading-[1.02] sm:leading-[0.95] tracking-[-0.035em] lg:tracking-[-4px] text-[#F2EFE8]"
           >
             {hero.headlineLines.map((line, idx) => (
               <span
                 key={line}
-                className="block overflow-hidden pb-[0.1em] -mb-[0.1em]"
+                className="block overflow-hidden pb-[0.12em] -mb-[0.12em]"
               >
                 <motion.span
                   {...lineAnim(idx * 0.08)}
                   className={`block ${
                     idx === 0
                       ? 'md:whitespace-nowrap'
-                      : 'min-[350px]:whitespace-nowrap'
+                      : 'whitespace-nowrap'
                   }`}
                 >
                   {line}

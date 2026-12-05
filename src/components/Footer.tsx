@@ -1,5 +1,6 @@
 import React from 'react';
 import { SITE_CONTENT } from '../content';
+import { BrandLogo } from './BrandLogo';
 
 export const Footer: React.FC = () => {
   const { footer } = SITE_CONTENT;
@@ -10,10 +11,13 @@ export const Footer: React.FC = () => {
 
   return (
     <footer className="w-full bg-[#111214] text-[#F2EFE8] border-t border-[#3A3B3E] py-8">
-      <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-4 px-5 sm:flex-row sm:items-center sm:px-8">
-        <p className="font-mono text-[11px] tracking-[0.5px] text-[#A8A29A]">
-          {footer.copyright}
-        </p>
+      <div className="mx-auto flex max-w-[1200px] flex-col items-start justify-between gap-6 px-5 sm:flex-row sm:items-center sm:px-8">
+        <div className="flex flex-col items-start gap-3">
+          <BrandLogo />
+          <p className="font-mono text-[11px] tracking-[0.5px] text-[#A8A29A]">
+            {footer.copyright}
+          </p>
+        </div>
 
         <button
           type="button"

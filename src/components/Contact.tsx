@@ -132,9 +132,6 @@ export const Contact: React.FC = () => {
                     className="group inline-flex items-center gap-1.5 text-[14px] text-[#F2EFE8] hover:text-[#E5483D] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E5483D]"
                   >
                     <span className="font-medium">{social.label}</span>
-                    <span className="text-[#A8A29A] group-hover:text-[#E5483D]">
-                      ({social.handle})
-                    </span>
                     <span className="text-[#E5483D]">
                       <UpRightArrowIcon />
                     </span>
