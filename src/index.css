@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #111214;
+    color: #F2EFE8;
+    scroll-padding-top: 4.5rem;
+  }
+
+  body {
+    background-color: #111214;
+    color: #F2EFE8;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+/* Continuous 40s linear marquee for the ticker strip */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee-scroll {
+  animation: marquee-scroll 40s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-scroll {
+  animation-play-state: paused;
+}
+
+/* Slow downward scroll indicator line in Hero */
+@keyframes hero-scroll-line {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(200%);
+  }
+}
+
+.animate-scroll-line {
+  animation: hero-scroll-line 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Decorative outlined ghost text behind Hero bottom */
+@keyframes ghost-drift {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  50% {
+    transform: translate3d(-5%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+.hero-ghost-text {
+  color: transparent;
+  -webkit-text-stroke: 1px #3A3B3E;
+  animation: ghost-drift 60s linear infinite;
+}
+
+/* Hairline section separators across the lower dark sections */
+#skills,
+#projects,
+#blog,
+#contact {
+  border-top: 1px solid #3A3B3E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee-scroll,
+  .animate-scroll-line,
+  .hero-ghost-text {
+    animation: none;
+  }
+}
